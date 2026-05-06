@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Generics\Generics\bin\Debug\net10.0\Generics.exe
+C:\Users\user\source\repos\Generics\Generics\bin\Debug\net10.0\Generics.deps.json
+C:\Users\user\source\repos\Generics\Generics\bin\Debug\net10.0\Generics.runtimeconfig.json
+C:\Users\user\source\repos\Generics\Generics\bin\Debug\net10.0\Generics.dll
+C:\Users\user\source\repos\Generics\Generics\bin\Debug\net10.0\Generics.pdb
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.AssemblyInfo.cs
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.dll
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\refint\Generics.dll
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.pdb
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\Generics.genruntimeconfig.cache
+C:\Users\user\source\repos\Generics\Generics\obj\Debug\net10.0\ref\Generics.dll
